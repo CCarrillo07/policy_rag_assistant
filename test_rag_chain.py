@@ -1,9 +1,9 @@
-from src.rag_chain import ask_policy_questions
+from src.rag_chain import ask_policy_question
 
 def main():
     question = "What is the Eligibility Criteria for a Udemy License?"
     
-    result = ask_policy_questions(question)
+    result = ask_policy_question(question)
     
     print("\n=== ANSWER ===")
     print(result["answer"])

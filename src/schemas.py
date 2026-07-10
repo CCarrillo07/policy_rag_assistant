@@ -18,11 +18,12 @@ class PolicyAnswer(BaseModel):
         description="Whether the answer was clearly found in the provided policy context."
     )
     answer: str = Field(
-        description="The direct answer to the user's question."
+        description="A complete but concise answer to the user's question."
     )
     sources: List[SourceReference] = Field(
         description="Sources that support the answer."
     )
-    limitations: str = Field(
+    limitations: str | None = Field(
+        default=None,
         description="Any ambiguity, missing information, or reason to contact HR/Payroll."
     )

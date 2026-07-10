@@ -1,0 +1,40 @@
+2026-07-10 15:59:34,460 | INFO | __main__ | Starting policy document ingestion
+2026-07-10 15:59:34,460 | INFO | src.document_loader | Loading policy documents from: C:\Users\crist\Documents\AI\AI projects\policy_rag_assistant\data\policies
+2026-07-10 15:59:35,066 | INFO | src.document_loader | Loaded file: Anti-Corruption- M-May 2025.v.pdf | Section/pages: 6
+2026-07-10 15:59:36,265 | INFO | src.document_loader | Loaded file: Code of Conduct Ethics-M-May 2025.pdf | Section/pages: 13
+2026-07-10 15:59:36,504 | INFO | src.document_loader | Loaded file: Coursera Policy_Feb 26.pdf | Section/pages: 4
+2026-07-10 15:59:38,053 | INFO | src.document_loader | Loaded file: Global Travel and Expense Policy - Motivus Sept 10 2025 1 (1).pdf | Section/pages: 21
+2026-07-10 15:59:38,056 | INFO | src.document_loader | Finished loading policy documents. Total sections/pages: 44
+2026-07-10 15:59:38,056 | INFO | __main__ | Loaded 44 document section/pages
+2026-07-10 15:59:38,056 | INFO | __main__ | Splitting documents into chunks
+2026-07-10 15:59:38,056 | INFO | src.document_loader | Splitting documents into chunks. Input documents: 44
+2026-07-10 15:59:38,066 | INFO | src.document_loader | Document splitting completed. Chunks created: 141
+2026-07-10 15:59:38,066 | INFO | __main__ | Created 141 chunks
+2026-07-10 15:59:38,066 | INFO | __main__ | Resetting existing vector store
+2026-07-10 15:59:38,066 | INFO | src.vector_store | Resetting vector store at: C:\Users\crist\Documents\AI\AI projects\policy_rag_assistant\storage\chroma
+2026-07-10 15:59:38,069 | INFO | __main__ | Building new vector store
+2026-07-10 15:59:38,070 | INFO | src.vector_store | Building vector store. Chunks to index: 141
+2026-07-10 15:59:38,070 | INFO | src.vector_store | Initializing embedding model: nomic-embed-text:latest
+2026-07-10 15:59:41,556 | INFO | httpx | HTTP Request: POST http://127.0.0.1:11434/api/embed "HTTP/1.1 200 OK"
+2026-07-10 15:59:42,231 | INFO | src.vector_store | Vector store built successfully at: C:\Users\crist\Documents\AI\AI projects\policy_rag_assistant\storage\chroma
+2026-07-10 15:59:42,232 | INFO | __main__ | Ingestion completed succesfully
+2026-07-10 16:05:14,304 | INFO | __main__ | Starting policy document ingestion
+2026-07-10 16:05:14,304 | INFO | src.document_loader | Loading policy documents from: C:\Users\crist\Documents\AI\AI projects\policy_rag_assistant\data\policies
+2026-07-10 16:05:15,143 | INFO | src.document_loader | Loaded file: Anti-Corruption- M-May 2025.v.pdf | Section/pages: 6
+2026-07-10 16:05:16,927 | INFO | src.document_loader | Loaded file: Code of Conduct Ethics-M-May 2025.pdf | Section/pages: 13
+2026-07-10 16:05:17,475 | INFO | src.document_loader | Loaded file: Coursera Policy_Feb 26.pdf | Section/pages: 4
+2026-07-10 16:05:19,515 | INFO | src.document_loader | Loaded file: Global Travel and Expense Policy - Motivus Sept 10 2025 1 (1).pdf | Section/pages: 21
+2026-07-10 16:05:19,515 | INFO | src.document_loader | Finished loading policy documents. Total sections/pages: 44
+2026-07-10 16:05:19,515 | INFO | __main__ | Loaded 44 document section/pages
+2026-07-10 16:05:19,515 | INFO | __main__ | Splitting documents into chunks
+2026-07-10 16:05:19,515 | INFO | src.document_loader | Splitting documents into chunks. Input documents: 44
+2026-07-10 16:05:19,524 | INFO | src.document_loader | Document splitting completed. Chunks created: 141
+2026-07-10 16:05:19,524 | INFO | __main__ | Created 141 chunks
+2026-07-10 16:05:19,524 | INFO | __main__ | Resetting existing vector store
+2026-07-10 16:05:19,525 | INFO | src.vector_store | Resetting vector store at: C:\Users\crist\Documents\AI\AI projects\policy_rag_assistant\storage\chroma
+2026-07-10 16:05:19,528 | INFO | __main__ | Building new vector store
+2026-07-10 16:05:19,529 | INFO | src.vector_store | Building vector store. Chunks to index: 141
+2026-07-10 16:05:19,529 | INFO | src.vector_store | Initializing embedding model: nomic-embed-text:latest
+2026-07-10 16:05:27,984 | INFO | httpx | HTTP Request: POST http://127.0.0.1:11434/api/embed "HTTP/1.1 200 OK"
+2026-07-10 16:05:28,387 | INFO | src.vector_store | Vector store built successfully at: C:\Users\crist\Documents\AI\AI projects\policy_rag_assistant\storage\chroma
+2026-07-10 16:05:28,387 | INFO | __main__ | Ingestion completed successfully
