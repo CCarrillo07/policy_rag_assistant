@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# Local policy files
+data/policies/*
+!data/policies/.gitkeep
+
+# Local vector database
+storage/chroma/
+
+# Streamlit
+.streamlit/
+
+# OS files
+.DS_Store
+Thumbs.db
